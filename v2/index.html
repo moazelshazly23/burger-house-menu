@@ -13,7 +13,17 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/hero-phone.css">
+<style>
+/* phone hero: about half a burger behind the headline */
+@media (max-width: 640px) {
+  .hero-bg {
+    background:
+      linear-gradient(90deg, rgba(10,10,10,.20) 0%, rgba(10,10,10,.62) 42%, rgba(10,10,10,.94) 76%, #0a0a0a 100%),
+      url("img/hero.webp") left -252px center / auto 56% no-repeat,
+      #0a0a0a;
+  }
+}
+</style>
 </head>
 <body>
 <div id="site-header"></div>
