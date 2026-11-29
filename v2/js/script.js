@@ -39,7 +39,7 @@ function priceOf(it, sizeIdx) {
 
 /* ---------- header / footer ---------- */
 function header() {
-  const links = [['المنيو', '#menu'], ['الوجبات', '#meals'], ['الفروع', '#branches'], ['أسئلة', '.faq']];
+  const links = [['المنيو', '#menu'], ['الفروع', '#branches'], ['أسئلة', '.faq']];
   $('#site-header').innerHTML = `
   <header class="header">
     <nav class="shell nav">
@@ -70,8 +70,7 @@ function footer() {
         </div>
         <div><h4>المنيو</h4>
           <a href="#bestsellers">الأكثر طلبًا</a>
-          <a href="#meals">الوجبات</a>
-          <a href="#menu">المنيو كامل</a>
+                    <a href="#menu">المنيو كامل</a>
         </div>
         <div><h4>الفروع</h4>
           <ul>
