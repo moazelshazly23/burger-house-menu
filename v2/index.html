@@ -160,5 +160,22 @@
 <script src="assets/i8.js"></script>
 <script src="assets/i9.js"></script>
 <script src="assets/boot.js?v=2"></script>
+<script>
+(function(){
+  var mq=matchMedia("(max-width: 640px)");
+  function apply(){
+    var el=document.querySelector(".hero-bg"), d=window.IMG&&window.IMG["hero.webp"];
+    if(!el) return;
+    if(mq.matches&&d){
+      el.style.backgroundImage='linear-gradient(90deg,rgba(10,10,10,.2) 0%,rgba(10,10,10,.62) 42%,rgba(10,10,10,.94) 76%,#0a0a0a 100%), url("'+d+'"), none';
+    } else {
+      el.style.backgroundImage="";
+    }
+  }
+  apply();
+  addEventListener("load",apply);
+  if(mq.addEventListener){mq.addEventListener("change",apply);}else if(mq.addListener){mq.addListener(apply);}
+})();
+</script>
 </body>
 </html>
