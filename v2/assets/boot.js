@@ -13,14 +13,19 @@
     function walk(rules){
       for(var j=0;j<rules.length;j++){
         var r=rules[j];
-        if(r.style&&r.style.backgroundImage&&r.style.backgroundImage.indexOf('img/')>-1){
-          r.style.backgroundImage=r.style.backgroundImage.replace(/url\(["']?[^"')]*img\/([^"')]+)["']?\)/g,function(m,n){return IMG[n]?'url('+IMG[n]+')':m;});
+        if(r.style){
+          var bi=r.style.backgroundImage;
+          if(bi&&bi.indexOf('img/')>-1){
+            var out=bi.replace(/url\(["']?[^"')]*img\/([^"')]+)["']?\)/g,function(m,n){return IMG[n]?'url("'+IMG[n]+'")':m;});
+            if(out!==bi)r.style.setProperty('background-image',out);
+          }
         }
         if(r.cssRules)walk(r.cssRules);
       }
     }
   }
-  fixCss();swapImg();
+  function run(){fixCss();swapImg();}
+  run();
   new MutationObserver(swapImg).observe(document.documentElement,{childList:true,subtree:true});
-addEventListener("load",function(){fixCss();swapImg();});
+  addEventListener('load',run);
 })();
