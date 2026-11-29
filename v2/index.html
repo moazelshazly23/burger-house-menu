@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="منيو برجر هاوس الإلكتروني — ساندوتشات، وجبات، حلويات ومشروبات بصورها وأسعارها. فرعين: الشين وبسيون. اطلب على واتساب.">
+<meta name="theme-color" content="#d81f26">
+<meta property="og:title" content="برجر هاوس | المنيو">
+<meta property="og:description" content="طعم السعادة يبدأ من هنا — منيو برجر هاوس كامل، اطلب على واتساب.">
+<title>برجر هاوس | المنيو</title>
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="shell hero-content">
+      <p class="eyebrow">فرعين · الشين وبسيون</p>
+      <h1>طعم السعادة<br><em>يبدأ من هنا.</em></h1>
+      <p class="lead">منيو برجر هاوس كامل — ساندوتشات، وجبات، حلويات ومشروبات، بصورها وأسعارها زي ما هي في المطعم.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#menu">شوف المنيو <b>←</b></a>
+        <a class="btn btn-ghost" href="#branches">الفروع</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong class="counter" data-target="13">0</strong><small>قسم في المنيو</small></div>
+        <div><strong class="counter" data-target="100">0</strong><small>صنف وأكتر</small></div>
+        <div><strong class="counter" data-target="2">0</strong><small>فرعين</small></div>
+      </div>
+    </div>
+    <div class="hero-sticker latin">TASTE OF<br>HAPPINESS <i>✦</i></div>
+    <a class="scroll-cue" href="#bestsellers">انزل تشوف المنيو <span>↓</span></a>
+  </section>
+
+  <section class="section shell" id="bestsellers">
+    <div class="section-head">
+      <div><p class="eyebrow">أشهر اللي عندنا</p><h2>الأكثر <em>طلبًا</em></h2></div>
+      <a class="text-link" href="#menu">المنيو كامل <b>←</b></a>
+    </div>
+    <div class="product-grid featured-products"></div>
+  </section>
+
+  <section class="experience">
+    <div class="shell experience-grid">
+      <div class="experience-image">
+        <img src="img/about.webp" alt="برجر هاوس" loading="lazy">
+        <span>طعم<br>السعادة</span>
+      </div>
+      <div class="experience-copy">
+        <p class="eyebrow">أكتر من منيو</p>
+        <h2>كل حاجة<br><em>في مكان واحد.</em></h2>
+        <p>المنيو كله زي ما هو في المطعم: 13 قسم وأكتر من 100 صنف، كل ساندوتش ووجبة بصورتها وسعرها. تختار اللي يعجبك، تحطه في السلة، وتبعت الطلب على واتساب الفرع اللي انت عايزه.</p>
+        <div class="feature-list">
+          <div><b>01</b><span><strong>المنيو كامل</strong>ساندوتشات، وجبات، حلويات ومشروبات بالأسعار</span></div>
+          <div><b>02</b><span><strong>طلب على واتساب</strong>الطلب بيوصل للفرع جاهز بالاسم والملاحظات</span></div>
+          <div><b>03</b><span><strong>فرعين</strong>الشين وبسيون — أرقامهم تحت</span></div>
+        </div>
+        <a class="btn btn-primary" href="#branches">الفروع والأرقام <b>←</b></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section shell offers-preview" id="meals">
+    <div class="section-head">
+      <div><p class="eyebrow">وجبات كاملة</p><h2>الوجبات <em>والبوكسات</em></h2></div>
+      <a class="text-link" href="#menu">كل الوجبات <b>←</b></a>
+    </div>
+    <div class="offer-row"></div>
+  </section>
+
+  <section class="section shell menu-section" id="menu">
+    <div class="section-head">
+      <div><p class="eyebrow">المنيو كامل</p><h2>اختار <em>اللي يعجبك</em></h2></div>
+    </div>
+    <div class="menu-tools">
+      <div class="filters" role="tablist"></div>
+      <label class="search"><span>⌕</span><input id="product-search" type="search" placeholder="دور على صنف..."></label>
+    </div>
+    <p class="results-label" aria-live="polite"></p>
+    <div class="menu-blocks"></div>
+    <p class="no-results" hidden>مفيش نتايج للكلمة دي. جرّب كلمة تانية.</p>
+  </section>
+
+  <section class="branches" id="branches">
+    <div class="shell">
+      <div class="section-head">
+        <div><p class="eyebrow">فروعنا</p><h2>تعالى <em>لحد عندنا</em></h2></div>
+      </div>
+      <div class="branch-grid">
+        <article class="branch">
+          <span class="num">01</span>
+          <h3>الفرع الأول — الشين</h3>
+          <p class="ad">طريق الشين بسيون، أمام البنك الزراعي</p>
+          <a class="ph" href="tel:+201016320125">0101 632 0125</a>
+          <div class="acts">
+            <a class="btn btn-primary" href="tel:+201016320125">اتصل بالفرع</a>
+            <a class="btn btn-wa" href="https://wa.me/201016320125" target="_blank" rel="noopener">اطلب واتساب</a>
+          </div>
+        </article>
+        <article class="branch">
+          <span class="num">02</span>
+          <h3>الفرع الثاني — بسيون</h3>
+          <p class="ad">شارع 23 يوليو، أمام مول الأندلس</p>
+          <a class="ph" href="tel:+201099659003">0109 965 9003</a>
+          <div class="acts">
+            <a class="btn btn-primary" href="tel:+201099659003">اتصل بالفرع</a>
+            <a class="btn btn-wa" href="https://wa.me/201099659003" target="_blank" rel="noopener">اطلب واتساب</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section shell faq">
+    <div class="section-head">
+      <div><p class="eyebrow">أسئلة سريعة</p><h2>قبل ما <em>تطلب</em></h2></div>
+    </div>
+    <div class="faq-list">
+      <details open><summary>إزاي أطلب من المنيو؟<span>+</span></summary><p>اختار الأصناف وحطها في السلة، وفي الآخر تختار الفرع وتكتب اسمك وملاحظاتك، والطلب يتبعت على واتساب الفرع جاهز بالتفاصيل والمجموع.</p></details>
+      <details><summary>الطلب بيوصل إزاي؟<span>+</span></summary><p>الطلب بيتبعت على واتساب الفرع اللي انت اختارته، والفرع بيرد عليك ويأكد معاك التوصيل والوقت.</p></details>
+      <details><summary>فين الفروع؟<span>+</span></summary><p>فرعين: الشين — طريق الشين بسيون، أمام البنك الزراعي (01016320125)، وبسيون — شارع 23 يوليو، أمام مول الأندلس (01099659003).</p></details>
+      <details><summary>الأسعار اللي في المنيو هي نفسها في الفرع؟<span>+</span></summary><p>الأسعار والأصناف مكتوبة زي ما هي في منيو المطعم، ولو في أي تغيير الفرع بيأكده معاك على واتساب قبل ما يجهز الطلب.</p></details>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="shell">
+      <p class="eyebrow">جاهز؟</p>
+      <h2>اطلب دلوقتي<br><em>وخليها علينا.</em></h2>
+      <a class="btn btn-primary" href="#menu">اختار من المنيو <b>←</b></a>
+    </div>
+  </section>
+</main>
+<div id="site-footer"></div>
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+<script src="assets/i1.js"></script>
+<script src="assets/i2.js"></script>
+<script src="assets/i3.js"></script>
+<script src="assets/i4.js"></script>
+<script src="assets/i5.js"></script>
+<script src="assets/i6.js"></script>
+<script src="assets/i7.js"></script>
+<script src="assets/i8.js"></script>
+<script src="assets/i9.js"></script>
+<script src="assets/boot.js"></script>
+</body>
+</html>
