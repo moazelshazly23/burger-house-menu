@@ -22,4 +22,5 @@
   }
   fixCss();swapImg();
   new MutationObserver(swapImg).observe(document.documentElement,{childList:true,subtree:true});
+addEventListener("load",function(){fixCss();swapImg();});
 })();
